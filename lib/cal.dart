@@ -58,7 +58,7 @@ class _1CalPageState extends State<CalPage> {
               onPressed: _calculate,
               style: ElevatedButton.styleFrom(
                 backgroundColor: const Color(0xFFE0AFA0),
-                foregroundColor: const Color(0xFF8A817C),
+                foregroundColor: const Color(0xFFFF7300),
                 padding: const EdgeInsets.symmetric(horizontal: 50, vertical: 15),
               ),
               child: const Text('คำนวณ'),
