@@ -30,10 +30,12 @@ class _1CalPageState extends State<CalPage> {
         title: const Text('เครื่องคิดเลขเปอร์เซ็นต์'),
       ),
       body: Padding(
-        padding: const EdgeInsets.all(20.0),
+        padding: const EdgeInsets.all(50.0),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
+            Text('การคำนวณ %' ,style: const TextStyle(fontSize: 20,fontWeight: FontWeight.w200) ,),
+            const SizedBox(height: 10),
             TextField(
               controller: _amountController,
               keyboardType: TextInputType.number,
@@ -61,7 +63,7 @@ class _1CalPageState extends State<CalPage> {
               ),
               child: const Text('คำนวณ'),
             ),
-            const SizedBox(height: 40),
+            const SizedBox(height: 20),
             Text(
               'คำตอบคือ: $_result',
               style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
