@@ -37,20 +37,34 @@ class MyHomePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return
-
-      Scaffold(
+    return Scaffold(
       body: Center(
-        child: TextButton(onPressed: () => Navigator.pushNamed(context, '/c' ),
-          child: Text('Start'),
-          style: TextButton.styleFrom(
-            backgroundColor: Color(0xFFE0AFA0),
-            foregroundColor: Color(0xFF8A817C),
-          ),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            const Text(
+              'โปรแกรมคำนวณ',
+              style: TextStyle(fontSize: 24, fontWeight: FontWeight.w100),
+            ),
+            const SizedBox(height: 20),
+            const Icon(Icons.percent_sharp,
+              size: 50,
+            ),
+            const SizedBox(height: 25), // เพิ่มระยะห่าง
+            TextButton(
+              onPressed: () => Navigator.pushNamed(context, '/c'),
+              style: TextButton.styleFrom(
+                backgroundColor: const Color(0xFFE0AFA0),
+                foregroundColor: const Color(0xFF8A817C),
+                padding: const EdgeInsets.symmetric(
+                    horizontal: 30, vertical: 15),
+              ),
+              child: const Text('Start', style: TextStyle(fontSize: 18)),
+            ),
+            const SizedBox(height: 20)
+          ],
         ),
       ),
     );
   }
 }
-
-
